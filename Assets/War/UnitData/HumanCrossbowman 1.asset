@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27a88c239363944ba1786abb7dd9c04, type: 3}
+  m_Name: HumanCrossbowman 1
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Crossbowman
+  scale: 2
+  sourceSheet: {fileID: 2800000, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+  idleAnim:
+    frames:
+    - {fileID: 394116520707136156, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 7528657747044271955, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 6262544627463309905, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 520016267991503771, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    fps: 6
+    loop: 1
+  walkAnim:
+    frames:
+    - {fileID: 8068836467790624699, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 327308406124540546, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: -1467019498117010693, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: -641473388480407602, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 5214352064417095131, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: -7949388988094889898, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    fps: 10
+    loop: 1
+  attackAnim:
+    frames:
+    - {fileID: -8486946377932025182, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 4407538107094382814, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 6754511150287732616, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 9061646247351013303, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 4314006483228619387, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: -8748213320729814440, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    fps: 12
+    loop: 0
+  hurtAnim:
+    frames:
+    - {fileID: 8493549281857679804, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: -8967190279547036802, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    fps: 12
+    loop: 0
+  deathAnim:
+    frames:
+    - {fileID: -8577490641235990805, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: -2234732204251062325, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 6749819788303268572, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: 2169448004062623989, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: -6634681823853926349, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    - {fileID: -985818929923167937, guid: 5084d2bb649b7d54aa10b7a6a3d79fe8, type: 3}
+    fps: 10
+    loop: 0
+  victoryAnim:
+    frames: []
+    fps: 10
+    loop: 1
+  attackHitFrame: 3
+  maxHealth: 50
+  damage: 10
+  attackRange: 6
+  attackCooldown: 1.1
+  moveSpeed: 2
+  separationRadius: 0.5
+  rangedDamageReduction: 0
+  cleaveRadius: 0
+  cleaveMultiplier: 0.35
+  projectilePrefab: {fileID: 8967544130616602284, guid: 910dc70115411884290ca89e26a58f8e, type: 3}
+  projectileSpawnOffset: {x: 0.1, y: 0.2}
+  projectileSpeed: 8
+  projectileArcHeight: 0
+  projectileSplashRadius: 0
+  projectileSpin: 0

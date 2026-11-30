@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27a88c239363944ba1786abb7dd9c04, type: 3}
+  m_Name: ElvesMage
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Mage
+  scale: 2
+  sourceSheet: {fileID: 2800000, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+  idleAnim:
+    frames:
+    - {fileID: -854810005972849736, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 973673661629190254, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -810427925397855356, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -2154936032735253750, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    fps: 6
+    loop: 1
+  walkAnim:
+    frames:
+    - {fileID: 1886551273677935763, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -4848001029151101371, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -5447835963127199025, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 2394564770838717226, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 5160522617805597113, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -8882305775308111377, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    fps: 10
+    loop: 1
+  attackAnim:
+    frames:
+    - {fileID: -8723477351589451331, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -2572826114843541119, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 1981977640553703336, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 792120788823670218, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 1533997357947665075, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -9086695906900341548, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    fps: 12
+    loop: 0
+  hurtAnim:
+    frames:
+    - {fileID: -2105757392642161164, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -6311316737519909864, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    fps: 12
+    loop: 0
+  deathAnim:
+    frames:
+    - {fileID: -6703910254764685637, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -5263372998328466650, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 3878564342774792593, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 1107299247849711266, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: 2082260769861647412, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    - {fileID: -2382697291478176841, guid: dcf4ec8b862253942abb8b031115fd96, type: 3}
+    fps: 10
+    loop: 0
+  victoryAnim:
+    frames: []
+    fps: 10
+    loop: 1
+  attackHitFrame: 3
+  maxHealth: 50
+  damage: 10
+  attackRange: 6
+  attackCooldown: 1.1
+  moveSpeed: 2
+  separationRadius: 0.5
+  rangedDamageReduction: 0
+  cleaveRadius: 0
+  cleaveMultiplier: 0.35
+  projectilePrefab: {fileID: 8967544130616602284, guid: 18f965085412a1c4b962e139c615c961, type: 3}
+  projectileSpawnOffset: {x: 0.1, y: 0.2}
+  projectileSpeed: 9
+  projectileArcHeight: 0
+  projectileSplashRadius: 0
+  projectileSpin: 0
