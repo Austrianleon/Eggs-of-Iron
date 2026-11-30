@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27a88c239363944ba1786abb7dd9c04, type: 3}
+  m_Name: GnomesBombThrower
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Bomb Thrower
+  scale: 2
+  sourceSheet: {fileID: 2800000, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+  idleAnim:
+    frames:
+    - {fileID: -8933520331870065499, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 160492794541760998, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 740981017011401151, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: -6038704593738025759, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    fps: 6
+    loop: 1
+  walkAnim:
+    frames:
+    - {fileID: -1513224612426739348, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: -4520516003763512436, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 7731751304014488886, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 6387634294215437828, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: -3365965577742970659, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: -3510063389006577196, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    fps: 10
+    loop: 1
+  attackAnim:
+    frames:
+    - {fileID: -5851165826531146957, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 8984155394299283186, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 3557488173759592006, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: -820338858171927383, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 8605948218495413614, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: -8146762685197922823, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    fps: 12
+    loop: 0
+  hurtAnim:
+    frames:
+    - {fileID: 5634971208433070176, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: -6788339886104069716, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    fps: 12
+    loop: 0
+  deathAnim:
+    frames:
+    - {fileID: -7767448645388898026, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 7968030466399563486, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: -5605895307541374907, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 7461968854897668162, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 3428030950271179126, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    - {fileID: 777206648926463718, guid: 742da1894ca3ad047884dedae1d269c2, type: 3}
+    fps: 10
+    loop: 0
+  victoryAnim:
+    frames: []
+    fps: 10
+    loop: 1
+  attackHitFrame: 3
+  maxHealth: 50
+  damage: 10
+  attackRange: 6
+  attackCooldown: 2.5
+  moveSpeed: 2
+  separationRadius: 0.5
+  rangedDamageReduction: 0
+  cleaveRadius: 0
+  cleaveMultiplier: 0.35
+  projectilePrefab: {fileID: 8967544130616602284, guid: 0f2c20c135128ef449ea72a91ebb9a92, type: 3}
+  projectileSpawnOffset: {x: 0.1, y: 0.2}
+  projectileSpeed: 6
+  projectileArcHeight: 1.6
+  projectileSplashRadius: 1.5
+  projectileSpin: 1
